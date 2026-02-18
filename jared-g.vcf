@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Jared Glentworth
+N:Glentworth;Jared;;;
+ORG:HEL Rimu Ltd
+TITLE: Service Manager
+TEL;TYPE=WORK,VOICE:+64276444928
+TEL;TYPE=CELL,VOICE:+64276444928
+EMAIL;TYPE=WORK:jared.g@helrimu.co.nz
+URL:https://helrimu.co.nz
+ADR;TYPE=WORK:;;66 Connett Road;New Plymouth;Taranaki;;New Zealand
+END:VCARD
